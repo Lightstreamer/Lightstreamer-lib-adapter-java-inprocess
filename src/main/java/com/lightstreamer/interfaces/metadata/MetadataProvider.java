@@ -417,14 +417,10 @@ public interface MetadataProvider {
 
     /**
      * Called by Lightstreamer Kernel to ask for the allowance of a publishing
-     * Mode for an Item. A publishing Mode can or cannot be allowed depending
-     * on the User.
-     * <BR>
-     * The Metadata Adapter should ensure that conflicting Modes are not
-     * both allowed for the same Item (even for different Users),
-     * otherwise some Requests will be eventually refused by Lightstreamer
-     * Kernel.
-     * The conflicting Modes are MERGE, DISTINCT and COMMAND.
+     * {@link com.lightstreamer.interfaces.metadata.Mode} for an Item.
+     * A publishing Mode can or cannot be allowed depending on the User.
+     * The behavior should be consistent with that of {@link #modeMayBeAllowed},
+     * which determines which Modes are supported for the Item.
      * <BR>
      * <BR>The method should perform fast. See the notes for
      * {@link #getItems(String, String, String, String)}.
@@ -439,11 +435,18 @@ public interface MetadataProvider {
     // Pertaining to DATA pool.
 
     /**
-     * Called by Lightstreamer Kernel to ask for the allowance of a publishing
-     * Mode for an Item (for at least one User).
-     * The Metadata Adapter should ensure that conflicting Modes are not
-     * both allowed for the same Item.
-     * The conflicting Modes are MERGE, DISTINCT and COMMAND.
+     * Called by Lightstreamer Kernel to determine the support of a publishing
+     * {@link com.lightstreamer.interfaces.metadata.Mode} for an Item.
+     * Note that the publishing Mode determines how Lightstreamer Kernel
+     * interprets the snapshot and subsequent updates received from the Data Adapter,
+     * hence this method should behave according to how the Data Adapter works.
+     * <BR>
+     * As a consequence, the implementation should ensure that at most one among
+     * the conflicting Modes (i.e. MERGE, DISTINCT, and COMMAND) is supported;
+     * on the other hand, RAW Mode poses no restrictions.
+     * In case support from multiple conflicting modes is declared, the publishing
+     * Mode used by Lightstreamer Kernel upon each subscription will be
+     * unpredictable and may lead to wrong behavior.
      * <BR>
      * <BR>The method should perform fast. If the implementation is slow,
      * it might delay the subscription request management.
@@ -456,7 +459,7 @@ public interface MetadataProvider {
      * @param item An Item name.
      * @param dataAdapter The name of the Data Adapter which supplies the specified item.
      * @param mode A publishing Mode.
-     * @return true if the publishing Mode is allowed.
+     * @return true if the publishing Mode is supported.
      */
     public boolean modeMayBeAllowed(@Nonnull String item, @Nonnull String dataAdapter, @Nonnull Mode mode);
     // Pertaining to DATA pool.
