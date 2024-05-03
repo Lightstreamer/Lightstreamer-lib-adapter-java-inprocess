@@ -382,33 +382,16 @@ public class LiteralBasedProvider extends MetadataProviderAdapter {
 
     /**
      * Reduced, backward-compatibility version of the Item List determination method.
-     * The operation is deferred to an even more reduced version of the method,
-     * where the sessionID argument is discarded. This also ensures
-     * backward compatibility with very old adapter classes derived from this one.
      *
      * @param user A User name.
      * @param sessionID A Session ID.
-     * @param itemList An Item List specification.
-     * @return An array with the names of the Items in the List, demanded to the 2-arguments overload.
-     * @throws ItemsException demanded to the 2-arguments overload.
-     * 
-     * @see #getItems(String, String, String, String)
-     */
-    public String[] getItems(String user, String sessionID, String itemList) throws ItemsException {
-        return getItems(user, itemList);
-    }
-
-    /**
-     * Reduced, backward-compatibility version of the Item List determination method.
-     *
-     * @param user A User name. Not used.
      * @param itemList An Item List specification.
      * @return An array with the names of the Items in the List.
      * @throws ItemsException never thrown.
      * 
      * @see #getItems(String, String, String, String)
      */
-    public String[] getItems(String user, String itemList) throws ItemsException {
+    public String[] getItems(String user, String sessionID, String itemList) throws ItemsException {
         return tokenize(itemList);
     }
 
@@ -435,29 +418,9 @@ public class LiteralBasedProvider extends MetadataProviderAdapter {
 
     /**
      * Reduced, backward-compatibility version of the Field List determination method.
-     * The operation is deferred to an even more reduced version of the method,
-     * where the sessionID argument is discarded. This also ensures
-     * backward compatibility with very old adapter classes derived from this one.
-     *
-     * @param user A User name.
-     * @param sessionID A Session ID.
-     * @param itemList The specification of the Item List whose Items the Field List
-     * is to be applied to.
-     * @param fieldList A Field List specification.
-     * @return An array with the names of the Fields in the List, demanded to the 3-arguments overload.
-     * @throws SchemaException demanded to the 3-arguments overload.
-     * 
-     * @see #getSchema(String, String, String, String, String)
-     */
-    public String[] getSchema(String user, String sessionID, String itemList, String fieldList)
-            throws SchemaException {
-        return getSchema(user, itemList, fieldList);
-    }
-
-    /**
-     * Reduced, backward-compatibility version of the Field List determination method.
      *
      * @param user A User name. Not used.
+     * @param sessionID A Session ID. Not used.
      * @param itemList The specification of the Item List whose Items the Field List
      * is to be applied to. Not used.
      * @param fieldList A Field List specification.
@@ -466,7 +429,7 @@ public class LiteralBasedProvider extends MetadataProviderAdapter {
      * 
      * @see #getSchema(String, String, String, String, String)
      */
-    public String[] getSchema(String user, String itemList, String fieldList)
+    public String[] getSchema(String user, String sessionID, String itemList, String fieldList)
             throws SchemaException {
         return tokenize(fieldList);
     }

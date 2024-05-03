@@ -520,37 +520,16 @@ public abstract class MetadataProviderAdapter implements MetadataProvider {
     /**
      * Called by Lightstreamer Kernel to check that a User is enabled to open
      * a new push Session.
-     * In this default implementation, a reduced version of the method
-     * is invoked, where the clientContext argument is discarded.
-     * This also ensures backward compatibility with very old adapter classes
-     * derived from this one.
-     *
-     * @param user A User name.
-     * @param sessionID The ID of a new Session.
-     * @param clientContext a Map of key-value pairs with client context information.
-     * @throws CreditsException demanded to the 2-arguments overload.
-     * @throws NotificationException demanded to the 2-arguments overload.
-     */
-    public void notifyNewSession(@Nullable String user, @Nonnull String sessionID,  @Nonnull Map clientContext)
-            throws CreditsException, NotificationException {
-        notifyNewSession(user, sessionID);
-    }
-
-    /**
-     * Reduced, backward-compatibility version of the Session authorization method.
-     * In case the standard version of the method is not overridden,
-     * this version of the method is invoked.
      * In this default implementation, the Metadata Adapter poses no
      * restriction.
      *
      * @param user not used.
      * @param sessionID not used.
+     * @param clientContext not used.
      * @throws CreditsException never thrown.
      * @throws NotificationException never thrown.
-     * 
-     * @see #notifyNewSession(String, String, Map)
      */
-    public void notifyNewSession(@Nullable String user, @Nonnull String sessionID)
+    public void notifyNewSession(@Nullable String user, @Nonnull String sessionID,  @Nonnull Map clientContext)
             throws CreditsException, NotificationException {
         // legal empty block
     }

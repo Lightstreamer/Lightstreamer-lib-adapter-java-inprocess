@@ -47,7 +47,9 @@ import javax.annotation.Nullable;
  * allowed to contain a single public overload for each interface method,
  * otherwise the Adapter can be refused (with the exception of notifyUser,
  * which has two overloaded versions).
- * But see {@link MetadataProviderAdapter} and
+ * However, in some cases of very old method versions, Adapter binaries including
+ * a public method based on such an old signature will be refused anyway.
+ * See also {@link MetadataProviderAdapter} and
  * {@link com.lightstreamer.adapters.metadata.LiteralBasedProvider}
  * for special cases related to the use of these classes.
  * <BR>
