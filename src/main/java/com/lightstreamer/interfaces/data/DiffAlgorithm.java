@@ -41,7 +41,16 @@ public enum DiffAlgorithm {
      * the custom "TLCP-diff" format). This algorithm applies to any strings,
      * only provided that they don't contain UTF-16 surrogate pairs.
      */
-    DIFF_MATCH_PATCH
+    DIFF_MATCH_PATCH,
+    
+    /**
+     * Computes the difference between two values with a very simple
+     * computation which only looks for a common prefix and/or a common suffix
+     * among the old and new value. The result is then expressed with
+     * the custom "TLCP-diff" format. This algorithm applies to any strings,
+     * only provided that they don't contain UTF-16 surrogate pairs.
+     */
+    PREFIX_SUFFIX_DIFF
     
 }
 
