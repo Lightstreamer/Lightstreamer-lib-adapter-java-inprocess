@@ -64,6 +64,7 @@ public class MpnSubscriptionInfo {
      * Returns the descriptor of the push notifications format of this subscription.
      * <BR>The structure of the format descriptor depends on the platform type
      * and it is represented in json.
+     * For further syntax details, see any of the Client SDKs in use. 
      * 
      * @return a descriptor of the push notifications format in json.
      */
@@ -74,6 +75,7 @@ public class MpnSubscriptionInfo {
 
     /**
      * Returns the optional expression that triggers the delivery of push notification.
+     * For syntax details, see any of the Client SDKs in use. 
      * 
      * @return a trigger expression, or null if not specified.
      */
