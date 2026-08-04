@@ -213,9 +213,10 @@ public class TableInfo {
      * The latter holds, in particular, when this object has been obtained
      * from an invocation of {@link MetadataProvider#notifyTablesClose}.
      * <BR>The unsubscription is usually requested by the client, but this method
-     * can override the client intentions. In this case, the client will just
+     * can override the client intentions. In this case, the client will
      * receive the notification of the unsubscription according with the API
-     * in use, but with no other information as to the cause.
+     * in use, but the notification may or may not provide a proper cause
+     * code depending on the API version.
      * <BR>Invoking this request while still inside {@link MetadataProvider#notifyNewTables}
      * is pointless; however, the request will be held, then carried out
      * after the underlying subscription attempt has finished.
