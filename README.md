@@ -19,9 +19,12 @@ The library is compatible with Lightstreamer Server since 7.4.8.
 
 For a version of this library compatible with earlier versions of Lightstreamer Server see [this tag](https://github.com/Lightstreamer/Lightstreamer-lib-adapter-java-inprocess/tree/v7.4.1).
 
+The source code is compatible with Java compiler since JDK 8.
+
 ## Using the API
 
-Since the API is available from the Maven Central Repository, to setup your development environment add the following dependency to your pom.xml:
+The compiled library is available from the Maven Central Repository.
+Hence, to setup your development environment, just add the following dependency to your pom.xml:
 
 ```xml
 <dependency>
@@ -30,6 +33,8 @@ Since the API is available from the Maven Central Repository, to setup your deve
     <version>8.1.0</version>
 </dependency>
 ```
+
+The library is compatible with Java runtime since JDK 8.
 
 ### LiteralBasedProvider Metadata Adapter
 
