@@ -1,6 +1,26 @@
 # Lightstreamer Changelog - SDK for Java In-Process Adapters
 
 
+## [8.2.0.beta.1] (xx-xx-xxxx)
+
+*Compatible with Lightstreamer Server since 8.0.0.alpha.1*
+*May not be compatible with code developed with the previous version; see compatibility notes below.*
+*May not be compatible with binaries developed with the previous version; see compatibility notes below.*
+
+**New Features**
+
+- Extended the DiffAlgorithm enumeration to include a constant for the prefix-suffix-diff, newly introduced in the Server.<br/>
+**COMPATIBILITY NOTE:** *Existing adapter source code will compile unchanged. Similarly, existing binaries will work unchanged.
+
+**Improvements**
+
+- Removed from LiteralBasedProvider the 2-arguments overload of getItems and the 3-arguments overload of getSchema, which were introduced to handle backward compatibility with very old Metadata Adapters.<br/>
+Likewise, removed from MetadataProviderAdapter the 2-arguments overload of notifyNewSession, which was introduced to handle backward compatibility with very old Metadata Adapters.<br/>
+Furthermore, the Adapters are now inspected to look for the presence of these old methods and, if any is found, the Adapter is refused. This restriction has been extended to the 2-arguments overload of notifyUser, which was removed from MetadataProviderAdapter in the previous version but still supported if found in Adapter binaries.<br/>
+**COMPATIBILITY NOTE:** *Adapter source code inheriting from LiteralBasedProvider or MetadataProviderAdapter which, for any of the above methods, refers to the old overload, may not compile and should be ported. Even if the code actually did compile, the generated binaries would be refused by the Server.*<br/>
+**COMPATIBILITY NOTE:** *Existing Adapter binaries which, for any of the above methods, include an implementation of the old overload, will no longer be accepted by the Server. Moreover, if they don't include an implementation of an old overload but still invoke one as a "super" implementation (a really unexpected corner case), they will incur in a runtime error. In all these cases, the Adapter should be ported and rebuilt (or you may contact Lightstreamer support for alternative workarounds).*
+
+
 ## [8.1.0] (11-06-2026)
 
 *Compatible with Lightstreamer Server since 7.4.8
