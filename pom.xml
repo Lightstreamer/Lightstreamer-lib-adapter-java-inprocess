@@ -7,7 +7,7 @@
   <groupId>com.lightstreamer</groupId>
   <artifactId>ls-adapter-inprocess</artifactId>
   <packaging>jar</packaging>
-  <version>8.1.0</version>
+  <version>9.0.0.alpha.1</version>
   
   <name>Lightstreamer Java In-Process Adapter API</name>
   <description>
@@ -39,10 +39,11 @@
   </scm>
   
   <properties>
-    <maven.compiler.source>1.8</maven.compiler.source>
-    <maven.compiler.target>1.8</maven.compiler.target>
+    <maven.compiler.source>17</maven.compiler.source>
+    <maven.compiler.target>17</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven-javadoc-plugin.version>3.0.1</maven-javadoc-plugin.version>
+    <maven-jar-plugin.version>2.4</maven-jar-plugin.version>
+    <maven-javadoc-plugin.version>3.10.0</maven-javadoc-plugin.version>
     <maven-source-plugin.version>3.0.1</maven-source-plugin.version>
   </properties>
   
@@ -80,8 +81,40 @@
           <artifactId>maven-javadoc-plugin</artifactId>
           <version>${maven-javadoc-plugin.version}</version>
         </plugin>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-jar-plugin</artifactId>
+          <version>${maven-jar-plugin.version}</version>
+          <executions>
+            <!-- Skip the default jar (without classifier) -->
+            <execution>
+              <id>default-jar</id>
+              <phase>none</phase>
+            </execution>
+            <!-- Create only the classified jar -->
+            <execution>
+              <id>classified-jar</id>
+             <phase>package</phase>
+              <goals>
+                <goal>jar</goal>
+              </goals>
+              <configuration>
+                <classifier>v9plus</classifier>
+              </configuration>
+            </execution>
+          </executions>
+        </plugin>
       </plugins>
     </pluginManagement>
+    <!-- Plugins outside pluginManagement are actually executed during the build.
+         pluginManagement only defines configuration/versions for inheritance. -->
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>${maven-jar-plugin.version}</version>
+      </plugin>
+    </plugins>
   </build>
   
   <profiles>
@@ -116,6 +149,7 @@
             <configuration>
               <doctitle>${project.name} ${project.version}</doctitle>
               <windowtitle>${project.artifactId} ${project.version}</windowtitle>
+              <show>protected</show>
             </configuration>
             <executions>
               <execution>
@@ -164,6 +198,7 @@
             <configuration>
               <doctitle>${project.name} ${project.version}</doctitle>
               <windowtitle>${project.artifactId} ${project.version}</windowtitle>
+              <show>protected</show>
             </configuration>
             <executions>
               <execution>
