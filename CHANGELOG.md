@@ -1,13 +1,13 @@
 # Lightstreamer Changelog - SDK for Java In-Process Adapters v9+
 
 
-## 9.0.0.alpha.1 (to be released)
+## 9.0.0-alpha1 (to be released)
 
-*Compatible with Lightstreamer Server since 8.0.0.alpha.1*
+*Compatible with Lightstreamer Server since 8.0.0-alpha1*
 *Not compatible with code developed with the previous version.*
 
 Completely redefined the Java interface, with different package names and classes, to follow a different approach, object-based rather than callback-based.
-See the [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) and the available [Documentation](docs/) for details.
+See the [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) and the available [Documentation](docs/) for details.
 To avoid confusion between the two kinds of interfaces, we will refer to Java In-Process Adapter SDK since version 9 also as the Java In-Process Adapter SDK v9+.
 
 **Main Changes**

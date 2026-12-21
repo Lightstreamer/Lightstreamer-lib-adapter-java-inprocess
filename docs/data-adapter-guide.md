@@ -256,4 +256,4 @@ After `restarted()`, all existing `ItemListener` instances become inactive. The 
 - [Architecture Overview](architecture-overview.md) — the overall SDK structure
 - [Metadata Adapter Guide](metadata-adapter-guide.md) — the authorization counterpart
 - [Threading and Async](threading-and-async.md) — concurrency model
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) — full Javadoc
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) — full Javadoc

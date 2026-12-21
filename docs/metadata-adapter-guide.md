@@ -339,4 +339,4 @@ public void setStateListener(StateListener stateListener) {
 - [Data Adapter Guide](data-adapter-guide.md) — the data provisioning counterpart
 - [Push Notifications (MPN) Guide](mpn-guide.md) — device authorization, subscription activation, notification format
 - [Threading and Async](threading-and-async.md) — concurrency model
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) — full Javadoc
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) — full Javadoc

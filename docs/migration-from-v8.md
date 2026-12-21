@@ -94,7 +94,7 @@ Replace the v8 dependency with the v9+ one:
 <dependency>
     <groupId>com.lightstreamer</groupId>
     <artifactId>ls-adapter-inprocess</artifactId>
-    <version>9.0.0.alpha.1</version>
+    <version>9.0.0-alpha1</version>
     <classifier>v9plus</classifier>
 </dependency>
 ```
@@ -272,4 +272,4 @@ The following features from v8 are no longer available in v9+:
 - [Getting Started](getting-started.md) — build a new adapter from scratch
 - [Data Adapter Guide](data-adapter-guide.md) — deep dive into the new data interface
 - [Metadata Adapter Guide](metadata-adapter-guide.md) — deep dive into the new metadata interface
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) — full Javadoc
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) — full Javadoc

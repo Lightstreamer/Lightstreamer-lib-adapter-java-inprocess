@@ -250,4 +250,4 @@ Selectors (`Predicate<ItemEvent>`) and Customizers (`Consumer<CustomizableItemEv
 - [Architecture Overview](architecture-overview.md) — the overall SDK structure
 - [Data Adapter Guide](data-adapter-guide.md) — data provisioning details
 - [Metadata Adapter Guide](metadata-adapter-guide.md) — authentication and authorization
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) — full Javadoc
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) — full Javadoc

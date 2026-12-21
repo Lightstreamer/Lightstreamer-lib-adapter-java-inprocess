@@ -16,7 +16,7 @@ Each Adapter Set is defined by a configuration file called `adapters.xml` placed
 
 ## Compatibility
 
-The library is compatible with Lightstreamer Server since 8.0.0.alpha.1.
+The library is compatible with Lightstreamer Server since 8.0.0-alpha1.
 
 For a version of this library compatible with earlier versions of Lightstreamer Server see [this tag](https://github.com/Lightstreamer/Lightstreamer-lib-adapter-java-inprocess/tree/8.1.0).
 
@@ -31,7 +31,7 @@ Hence, to setup your development environment, just add the following dependency 
 <dependency>
     <groupId>com.lightstreamer</groupId>
     <artifactId>ls-adapter-inprocess</artifactId>
-    <version>9.0.0.alpha.1</version>
+    <version>9.0.0-alpha1</version>
     <classifier>v9plus</classifier>
 </dependency>
 ```
@@ -69,7 +69,7 @@ Assuming Maven is installed and available in your path you can build the library
 
 - [Maven repository](https://mvnrepository.com/artifact/com.lightstreamer/ls-adapter-inprocess)
 
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/)
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/)
 
 ## Support
 

@@ -124,4 +124,4 @@ See the [typical subscription workflow](images/typical-subscription-workflow.png
 - [Push Notifications (MPN) Guide](mpn-guide.md) — device authorization, subscription activation, notification format
 - [Threading and Async](threading-and-async.md) — concurrency model and async patterns
 - [Migration from v8](migration-from-v8.md) — upgrading from the previous SDK version
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) — full Javadoc
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) — full Javadoc

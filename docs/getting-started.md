@@ -16,7 +16,7 @@ Add the following to your `pom.xml`:
 <dependency>
     <groupId>com.lightstreamer</groupId>
     <artifactId>ls-adapter-inprocess</artifactId>
-    <version>9.0.0.alpha.1</version>
+    <version>9.0.0-alpha1</version>
     <classifier>v9plus</classifier>
 </dependency>
 ```
@@ -212,4 +212,4 @@ Create a subfolder under the Server's `adapters/` directory (e.g., `adapters/MyA
 - [Push Notifications (MPN) Guide](mpn-guide.md) — device authorization, subscription activation, notification format
 - [Threading and Async](threading-and-async.md) — concurrency model and `CompletionStage` patterns
 - [Examples](https://demos.lightstreamer.com/?p=lightstreamer&t=adapter&a=javaadapter) — complete working adapter examples
-- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0.alpha.1/) — full Javadoc
+- [API Reference](https://lightstreamer.com/api/ls-adapter-inprocess/9.0.0-alpha1/) — full Javadoc
