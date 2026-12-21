@@ -1,7 +1,7 @@
 # Lightstreamer Changelog - SDK for Java In-Process Adapters
 
 
-## [8.2.0.beta.1] (xx-xx-xxxx)
+## [8.2.0.beta.1] (to be released)
 
 *Compatible with Lightstreamer Server since 8.0.0.alpha.1*
 *May not be compatible with code developed with the previous version; see compatibility notes below.*
