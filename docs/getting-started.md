@@ -21,7 +21,7 @@ Add the following to your `pom.xml`:
 </dependency>
 ```
 
-> The `v9plus` classifier distinguishes v9+ artifacts from earlier SDK versions.
+> The `v9plus` classifier distinguishes v9+ artifacts from earlier SDK versions. The same library is also published as the main artifact (without classifier), so the `<classifier>` element can also be omitted.
 
 ## Implement a Minimal Data Adapter
 

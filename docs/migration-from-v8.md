@@ -99,6 +99,8 @@ Replace the v8 dependency with the v9+ one:
 </dependency>
 ```
 
+> The `v9plus` classifier makes the switch to the v9+ library explicit. The same library is also published as the main artifact (without classifier), so the `<classifier>` element can also be omitted.
+
 > **JDK requirement**: The prebuilt library JAR targets Java 17, so compiling against it requires **JDK 17 or later**.
 >
 > For **legacy environments** that still use Java 8 language features, you can set `source`/`target` to `1.8` in your build configuration; at runtime, the Lightstreamer Server already runs on Java 17+, so the resulting adapter classes load without issues. If JDK 17+ is not available for the build either, you can compile the SDK from source (the source code is Java 8 compatible) and use **JDK 8** for the entire build.

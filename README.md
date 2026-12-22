@@ -37,6 +37,7 @@ Hence, to setup your development environment, just add the following dependency 
 ```
 
 To avoid confusion with previous versions of the SDK, the v9+ artifacts are addressed with the "v9plus" classifier.
+The same library is also published as the main artifact (without classifier), hence the `<classifier>` element can also be omitted.
 The library is compatible with Java runtime since JDK 17.
 
 ## Build
