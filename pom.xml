@@ -86,15 +86,12 @@
           <artifactId>maven-jar-plugin</artifactId>
           <version>${maven-jar-plugin.version}</version>
           <executions>
-            <!-- Skip the default jar (without classifier) -->
-            <execution>
-              <id>default-jar</id>
-              <phase>none</phase>
-            </execution>
-            <!-- Create only the classified jar -->
+            <!-- The default jar (without classifier) is kept, as Maven Central
+                 requires the main artifact; the classified jar is an identical
+                 copy published alongside it -->
             <execution>
               <id>classified-jar</id>
-             <phase>package</phase>
+              <phase>package</phase>
               <goals>
                 <goal>jar</goal>
               </goals>
