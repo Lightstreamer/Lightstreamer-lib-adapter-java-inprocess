@@ -150,6 +150,7 @@
               <doctitle>${project.name} ${project.version}</doctitle>
               <windowtitle>${project.artifactId} ${project.version}</windowtitle>
               <show>protected</show>
+              <outputDirectory>${project.build.directory}</outputDirectory>
             </configuration>
             <executions>
               <execution>
@@ -199,6 +200,7 @@
               <doctitle>${project.name} ${project.version}</doctitle>
               <windowtitle>${project.artifactId} ${project.version}</windowtitle>
               <show>protected</show>
+              <outputDirectory>${project.build.directory}</outputDirectory>
             </configuration>
             <executions>
               <execution>
