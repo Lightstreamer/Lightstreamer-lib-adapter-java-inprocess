@@ -17,7 +17,7 @@ In case you want to use Eclipse for developing and running your own Adapter Set,
 
 The library is compatible with Lightstreamer Server since 8.0.0-alpha1.
 
-For a version of this library compatible with earlier versions of Lightstreamer Server see [this tag](https://github.com/Lightstreamer/Lightstreamer-lib-adapter-java-inprocess/tree/v8.1.0).
+For a version of this library compatible with earlier versions of Lightstreamer Server see [this tag](https://github.com/Lightstreamer/Lightstreamer-lib-adapter-java-inprocess/tree/8.1.0).
 
 The source code is compatible with Java compiler since JDK 8.
 
