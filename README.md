@@ -3,13 +3,13 @@
 This project includes the source code of the Lightstreamer Java In-process Adapter API specification.
 This resource is needed to write Data Adapters and Metadata Adapters for Lightstreamer Server in Java. The adapters will run in process with the Lightstreamer Server.
 Each Lightstreamer session requires the presence of an Adapter Set, which is made up of one Metadata Adapter and one or multiple Data Adapters. Multiple Adapter Sets can be plugged onto Lightstreamer Server.
-Please refer to [General Concepts](https://lightstreamer.com/docs/ls-server/latest/General%20Concepts.pdf) document for further details about the role of the Adapters in Lightstreamer.
+Please refer to [General Concepts](https://lightstreamer.com/docs/ls-server/latest_7/General%20Concepts.pdf) document for further details about the role of the Adapters in Lightstreamer.
 
 ![architecture](architecture.png)
 
 ## Configuration
 
-Each Adapter Set is defined by a configuration file called `adapters.xml` placed in a specific subfolder of `/adapters`. Please refer to the WELCOME Adapter Set pre-installed in the factory download of Lightstreamer as a reference of Adapters deploy and to [the provided template of adapters.xml](https://lightstreamer.com/docs/ls-server/latest/inprocess_adapter_conf_template/adapters.xml) for a complete description of all the parameters configurable for an Adapter Set.
+Each Adapter Set is defined by a configuration file called `adapters.xml` placed in a specific subfolder of `/adapters`. Please refer to the WELCOME Adapter Set pre-installed in the factory download of Lightstreamer as a reference of Adapters deploy and to [the provided template of adapters.xml](https://lightstreamer.com/docs/ls-server/latest_7/inprocess_adapter_conf_template/adapters.xml) for a complete description of all the parameters configurable for an Adapter Set.
 
 In case you want to use Eclipse for developing and running your own Adapter Set, please refer to the instructions provided in this [thread](https://forum.lightstreamer.com/d/4875-developing-running-an-adapter-set-using-eclipse-java/24) of our [Java Adapter API](https://forum.lightstreamer.com/t/adapter-api?q=6-java-adapter-api) support forum.
 
@@ -35,7 +35,7 @@ Since the API is available from the Maven Central Repository, to setup your deve
 
 This project includes a simple full implementation of Metadata Adapter in Java, <b>LiteralBasedProvider</b>, made available as sample for inspiration and/or extension.
 
-The [LiteralBasedProvider](https://github.com/Lightstreamer/Lightstreamer-lib-adapter-java-inprocess/tree/master/src/main/java/com/lightstreamer/adapters/metadata) extends the [MetadataProviderAdapter](https://lightstreamer.com/sdks/ls-adapter-inprocess/8.1.0/api/com/lightstreamer/interfaces/metadata/MetadataProviderAdapter.html) abstract class (which in turn implements the MetadataProvider interface). It is used in many Lightstreamer examples and demos, in combination with different Data Adapters and Clients.
+The [LiteralBasedProvider](src/main/java/com/lightstreamer/adapters/metadata) extends the [MetadataProviderAdapter](https://lightstreamer.com/sdks/ls-adapter-inprocess/8.1.0/api/com/lightstreamer/interfaces/metadata/MetadataProviderAdapter.html) abstract class (which in turn implements the MetadataProvider interface). It is used in many Lightstreamer examples and demos, in combination with different Data Adapters and Clients.
 It is also useful when developing proof of concepts and prototypes, where the main focus is on the Data Adapter.
 
 #### Configure the LiteralBasedProvider Metadata Adapter
@@ -97,7 +97,7 @@ The following code snippet shows an example of `adapters.xml` configuration of t
   </metadata_provider>
 ```
 
-Above, are shown only the specific parameters of *LiteralBasedProvider* Metadata Adapter. Use the generic template (see the [Java In-Process Adapter Interface Project](https://github.com/Lightstreamer/Lightstreamer-lib-adapter-java-inprocess#configuration) ) as a reference for a complete overview of configuration options.
+Above, are shown only the specific parameters of *LiteralBasedProvider* Metadata Adapter. Use the generic template (see the [Java In-Process Adapter Interface Project](#configuration) ) as a reference for a complete overview of configuration options.
 
 ## Build
 
